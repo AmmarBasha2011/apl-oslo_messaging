@@ -1,20 +1,20 @@
 {
-  "name": "oslo_messaging",
-  "package": "oslo.messaging",
-  "version": "1.0.0",
-  "title": "مكتبة oslo_messaging — مكتبة oslo_messaging للغة APL للغة APL",
-  "description": "مكتبة oslo_messaging للغة APL. كلمات عربية للغة APL تلف حزمة oslo_messaging.",
-  "entry": "oslo_messaging_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "oslo.messaging"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "oslo_messaging"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-oslo_messaging"
+ "name": "oslo_messaging",
+ "package": "oslo.messaging",
+ "version": "1.0.0",
+ "title": "مكتبة oslo_messaging للغة APL",
+ "description": "مكتبة oslo_messaging للغة APL. كلمات عربية للغة APL تلف حزمة oslo_messaging.",
+ "entry": "oslo_messaging_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "oslo.messaging"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "oslo_messaging"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-oslo_messaging"
 }
